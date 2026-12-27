@@ -3,10 +3,10 @@ layout: post
 title: "Don't Let the Dogs Out! Z-Wave Gate Sensors in Home Assistant"
 date: 2026-12-27
 categories: [home assistant, z-wave, automation, 3d printing]
-youtube_id: VIDEO_ID
+youtube_id: eQWlcPdm_Ok
 ---
 
-{% include youtube-embed.html id="VIDEO_ID" %}
+{% include youtube-embed.html id="eQWlcPdm_Ok" %}
 
 To let my robot mower into the backyard, I have to leave the side gate open. That puts me one open door away from the dogs taking themselves on a self-guided tour of the neighborhood, and we just added a puppy named Sierra to the mix. In this video I put Z-Wave sensors on all three of our fence gates and build a Home Assistant automation that yells at me if I open the mudroom door while a gate is open.
 
@@ -26,7 +26,7 @@ When the mudroom door opens, Home Assistant checks whether any of the three gate
 - **[Home Assistant Connect ZWA-2](https://www.home-assistant.io/connect/zwa-2)** — The Z-Wave antenna that connects the sensors to Home Assistant.
 - **Project Source Ceramic Block Magnets (3-pack)** — Stronger than the magnet that comes with the sensor, so a little play in the latch doesn't read as open.
 - **Worm clamps** — Hold the mounts to the gate pipe.
-- **[3D-Printed Gate Sensor Mounts (MakerWorld)](MAKERWORLD_LINK)** — Print them in ASA, not PLA, which will warp and get brittle in direct summer sun. The gasket is TPU.
+- **[3D-Printed Gate Sensor Mounts (MakerWorld)](https://makerworld.com/en/models/3936311-zse41-gate-sensor-mount-for-pipe-gates#profileId-4580075)** — Print them in ASA, not PLA, which will warp and get brittle in direct summer sun. The gasket is TPU.
 - **[SolidCraft](https://github.com/bherbruck/solidcraft)** — The parametric CAD app Claude used to draw version two.
 
 ---
