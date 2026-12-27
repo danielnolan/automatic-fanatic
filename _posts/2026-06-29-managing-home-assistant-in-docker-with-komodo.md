@@ -26,7 +26,7 @@ Home Assistant Core • Z-Wave JS • Mosquitto MQTT • OpenThread Border Route
 - **[Komodo Home Assistant integration](https://github.com/dkarv/ha-komodo)** — Surfaces stacks, containers, and update entities in Home Assistant (install via HACS).
 - **[HACS](https://hacs.xyz)** — Home Assistant Community Store.
 - **[Home Assistant](https://www.home-assistant.io)** — The brains of the whole thing.
-- **[My full Docker homelab repo](https://github.com/danielnolan/docker_homelab)** — Every compose file, env, network, and volume from this setup.
+- **[My full Docker homelab repo](https://github.com/danielnolan/docker_homelab/tree/komodo)** — Every compose file, env, network, and volume from this setup.
 
 ---
 
